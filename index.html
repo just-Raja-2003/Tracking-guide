@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Platform Tracking Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs">
+        <button class="tab-btn active" data-view="home">Home</button>
+        <button class="tab-btn" data-view="workflow">Workflow</button>
+        <button class="tab-btn" data-view="quick-check">Quick Check</button>
+        <button class="tab-btn" data-view="warnings">Warnings</button>
+    </nav>
+
+    <div class="container">
+        <!-- Home/Dashboard View -->
+        <div id="home" class="view active">
+            <h1>Gaming Platform Tracking Guide</h1>
+            <p class="intro">This comprehensive guide provides step-by-step instructions for monitoring the legal status and enforcement actions against Yono Arcade (uonoarcade.com) and similar illegal gaming platforms in India. Use the tracking methods below to verify domain status, check government databases, and stay updated on legal proceedings.</p>
+            
+            <div class="methods-grid">
+                <button class="method-btn technical" data-method="1">
+                    <span class="method-number">1</span>
+                    <h3>WHOIS Domain Lookup</h3>
+                    <p>Check domain registration details</p>
+                </button>
+                
+                <button class="method-btn technical" data-method="2">
+                    <span class="method-number">2</span>
+                    <h3>DNS Lookup</h3>
+                    <p>Verify domain resolution status</p>
+                </button>
+                
+                <button class="method-btn webbased" data-method="3">
+                    <span class="method-number">3</span>
+                    <h3>Online WHOIS Tools</h3>
+                    <p>Use web-based lookup tools</p>
+                </button>
+                
+                <button class="method-btn webbased" data-method="4">
+                    <span class="method-number">4</span>
+                    <h3>Domain Blacklist Checker</h3>
+                    <p>Check if domain is blacklisted</p>
+                </button>
+                
+                <button class="method-btn security" data-method="5">
+                    <span class="method-number">5</span>
+                    <h3>VirusTotal Security Scan</h3>
+                    <p>Scan for security threats</p>
+                </button>
+                
+                <button class="method-btn government" data-method="6">
+                    <span class="method-number">6</span>
+                    <h3>Government Database</h3>
+                    <p>Check official blocking lists</p>
+                </button>
+                
+                <button class="method-btn news" data-method="7">
+                    <span class="method-number">7</span>
+                    <h3>News Monitoring Setup</h3>
+                    <p>Set up automated news alerts</p>
+                </button>
+                
+                <button class="method-btn reviews" data-method="8">
+                    <span class="method-number">8</span>
+                    <h3>Review Platform Monitoring</h3>
+                    <p>Track user complaints and reviews</p>
+                </button>
+                
+                <button class="method-btn legal" data-method="9">
+                    <span class="method-number">9</span>
+                    <h3>Legal Case Tracking</h3>
+                    <p>Monitor court proceedings</p>
+                </button>
+            </div>
+        </div>
+
+        <!-- Method Detail Views -->
+        <div id="method-1" class="view method-view">
+            <h1>Method 1: WHOIS Domain Lookup</h1>
+            <p class="category-badge technical">Technical</p>
+            
+            <h2>Step-by-Step Instructions</h2>
+            <div class="steps">
+                <div class="step">
+                    <h3>Step 1: Open Command Line Interface</h3>
+                    <div class="os-instructions">
+                        <div class="os-box">
+                            <strong>Windows:</strong>
+                            <p>Press Windows Key + R, type <code>cmd</code>, press Enter</p>
+                        </div>
+                        <div class="os-box">
+                            <strong>Mac/Linux:</strong>
+                            <p>Open Terminal from Applications</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 2: Enter WHOIS Command</h3>
+                    <div class="command-block">
+                        <code>whois uonoarcade.com</code>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 3: Execute and Wait</h3>
+                    <p>Press Enter and wait 3-5 seconds for results</p>
+                </div>
+            </div>
+            
+            <h2>Example Output</h2>
+            <div class="example-output">
+                <pre>Domain Name: UONOARCADE.COM
+Registrar WHOIS Server: whois.directnic.com
+Updated Date: 2024-08-15T10:20:30Z
+Creation Date: 2016-12-01T08:45:12Z
+Registry Expiry Date: 2025-12-01T08:45:12Z
+Registrant: Privacy Protected
+Name Server: [nameserver information]</pre>
+            </div>
+            
+            <h2>Red Flags to Look For</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Red Flag</th>
+                        <th>Meaning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Privacy Protected</td>
+                        <td>Owner hiding identity</td>
+                    </tr>
+                    <tr>
+                        <td>Multiple nameserver changes</td>
+                        <td>Trying to evade blocking</td>
+                    </tr>
+                    <tr>
+                        <td>Expiry date in past</td>
+                        <td>Domain expired but still accessible</td>
+                    </tr>
+                    <tr>
+                        <td>Offshore registrant</td>
+                        <td>Operating outside Indian jurisdiction</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showView('home')">← Home</button>
+                <button class="btn btn--primary" onclick="showMethod(2)">Next: DNS Lookup →</button>
+            </div>
+        </div>
+
+        <div id="method-2" class="view method-view">
+            <h1>Method 2: DNS Lookup</h1>
+            <p class="category-badge technical">Technical</p>
+            
+            <h2>Step-by-Step Instructions</h2>
+            <div class="steps">
+                <div class="step">
+                    <h3>Step 1: Open Terminal/Command Prompt</h3>
+                    <p>Use the same method as Method 1</p>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 2: Using dig Command</h3>
+                    <div class="command-block">
+                        <code>dig uonoarcade.com</code>
+                    </div>
+                    <p class="note">Note: dig may not be available on Windows by default</p>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 3: Alternative - nslookup</h3>
+                    <div class="command-block">
+                        <code>nslookup uonoarcade.com</code>
+                    </div>
+                    <p class="note">Works on all operating systems</p>
+                </div>
+            </div>
+            
+            <h2>Result Interpretation</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Result</th>
+                        <th>Meaning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Returns IP Address</td>
+                        <td>Domain is currently online</td>
+                    </tr>
+                    <tr>
+                        <td>NXDOMAIN error</td>
+                        <td>Domain doesn't exist or blocked</td>
+                    </tr>
+                    <tr>
+                        <td>SERVFAIL error</td>
+                        <td>DNS server error or blocking in progress</td>
+                    </tr>
+                    <tr>
+                        <td>No response</td>
+                        <td>ISP/MeitY blocking the query</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(1)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(3)">Next: Online WHOIS Tools →</button>
+            </div>
+        </div>
+
+        <div id="method-3" class="view method-view">
+            <h1>Method 3: Online WHOIS Tools</h1>
+            <p class="category-badge webbased">Web-based</p>
+            
+            <h2>Recommended Tools</h2>
+            
+            <div class="tool-section">
+                <h3>Tool 1: Whois.com</h3>
+                <p><strong>URL:</strong> <a href="https://www.whois.com/whois/" target="_blank">https://www.whois.com/whois/</a></p>
+                <ol>
+                    <li>Visit the website</li>
+                    <li>Enter "uonoarcade.com" in the search box</li>
+                    <li>Click "Search" and review results</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Tool 2: Who.is</h3>
+                <p><strong>URL:</strong> <a href="https://who.is/" target="_blank">https://who.is/</a></p>
+                <ol>
+                    <li>Navigate to who.is</li>
+                    <li>Type the domain name in the search field</li>
+                    <li>Analyze the returned registration data</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Tool 3: Zoho WHOIS</h3>
+                <p><strong>URL:</strong> <a href="https://www.zoho.com/toolkit/whois.html" target="_blank">https://www.zoho.com/toolkit/whois.html</a></p>
+                <ol>
+                    <li>Open Zoho WHOIS Toolkit</li>
+                    <li>Enter domain in the lookup field</li>
+                    <li>Check registration details and expiry dates</li>
+                </ol>
+            </div>
+            
+            <h2>Checklist - What to Look For</h2>
+            <ul class="checklist">
+                <li>Registration date (older domains more established)</li>
+                <li>Expiry date (check if domain is about to expire)</li>
+                <li>Registrant information (privacy protection?)</li>
+                <li>Name servers (frequent changes indicate evasion)</li>
+                <li>Registrar location (offshore registrars harder to enforce)</li>
+            </ul>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(2)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(4)">Next: Blacklist Checker →</button>
+            </div>
+        </div>
+
+        <div id="method-4" class="view method-view">
+            <h1>Method 4: Domain Blacklist Checker</h1>
+            <p class="category-badge webbased">Web-based</p>
+            
+            <h2>Blacklist Checking Tools</h2>
+            
+            <div class="tool-section">
+                <h3>Tool 1: Sitechecker</h3>
+                <p><strong>URL:</strong> <a href="https://sitechecker.pro/blacklist-checker/" target="_blank">https://sitechecker.pro/blacklist-checker/</a></p>
+                <ol>
+                    <li>Open Sitechecker Blacklist Checker</li>
+                    <li>Enter "uonoarcade.com"</li>
+                    <li>Click "Check" and wait for results</li>
+                    <li>Review which blacklists flag the domain</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Tool 2: IsItBan</h3>
+                <p><strong>URL:</strong> <a href="https://isitban.com/" target="_blank">https://isitban.com/</a></p>
+                <ol>
+                    <li>Visit IsItBan website</li>
+                    <li>Input the domain name</li>
+                    <li>Check ban status across multiple countries</li>
+                    <li>Look specifically at India status</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Tool 3: DNSChecker IP Blacklist</h3>
+                <p><strong>URL:</strong> <a href="https://dnschecker.org/ip-blacklist-checker.php" target="_blank">https://dnschecker.org/ip-blacklist-checker.php</a></p>
+                <ol>
+                    <li>Go to DNSChecker tool</li>
+                    <li>First resolve domain to IP using DNS lookup</li>
+                    <li>Enter the IP address in blacklist checker</li>
+                    <li>Review blacklist database results</li>
+                </ol>
+            </div>
+            
+            <h2>Results Interpretation</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Finding</th>
+                        <th>Interpretation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Listed on 0 blacklists</td>
+                        <td>Not flagged by security databases (yet)</td>
+                    </tr>
+                    <tr>
+                        <td>Listed on 1-3 blacklists</td>
+                        <td>Some security concerns identified</td>
+                    </tr>
+                    <tr>
+                        <td>Listed on 4+ blacklists</td>
+                        <td>Widely recognized as problematic</td>
+                    </tr>
+                    <tr>
+                        <td>Banned in India</td>
+                        <td>Government enforcement in effect</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(3)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(5)">Next: VirusTotal Scan →</button>
+            </div>
+        </div>
+
+        <div id="method-5" class="view method-view">
+            <h1>Method 5: VirusTotal Security Scan</h1>
+            <p class="category-badge security">Security</p>
+            
+            <h2>Step-by-Step Instructions</h2>
+            <div class="steps">
+                <div class="step">
+                    <h3>Step 1: Navigate to VirusTotal</h3>
+                    <p>Go to <a href="https://www.virustotal.com/" target="_blank">https://www.virustotal.com/</a></p>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 2: Select URL Tab</h3>
+                    <p>Click on the "URL" tab at the top of the page</p>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 3: Enter Domain</h3>
+                    <div class="command-block">
+                        <code>https://www.uonoarcade.com</code>
+                    </div>
+                    <p>Enter the full URL in the search box</p>
+                </div>
+                
+                <div class="step">
+                    <h3>Step 4: Scan and Wait</h3>
+                    <p>Click "Scan" button and wait 10-30 seconds for analysis</p>
+                </div>
+            </div>
+            
+            <h2>Detection Ratio Interpretation</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Detection Ratio</th>
+                        <th>Risk Level</th>
+                        <th>Meaning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>0/70</td>
+                        <td><span class="status status--success">Clean</span></td>
+                        <td>No threats detected by security engines</td>
+                    </tr>
+                    <tr>
+                        <td>1-5/70</td>
+                        <td><span class="status status--info">Low</span></td>
+                        <td>Some security concerns flagged</td>
+                    </tr>
+                    <tr>
+                        <td>6-15/70</td>
+                        <td><span class="status status--warning">Moderate</span></td>
+                        <td>Multiple engines detected issues</td>
+                    </tr>
+                    <tr>
+                        <td>15+/70</td>
+                        <td><span class="status status--error">High Risk</span></td>
+                        <td>Widely flagged as malicious or deceptive</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h2>Real Example Walkthrough</h2>
+            <div class="example-output">
+                <h4>Sample VirusTotal Output:</h4>
+                <pre>URL: https://www.uonoarcade.com
+Detection: 8/90 security vendors flagged as malicious
+
+Categories:
+- Gambling
+- Phishing
+- Unethical
+
+Flags:
+- Suspicious payment processing
+- No proper licensing information
+- User complaints about fund withdrawal</pre>
+            </div>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(4)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(6)">Next: Government Database →</button>
+            </div>
+        </div>
+
+        <div id="method-6" class="view method-view">
+            <h1>Method 6: Government Database Checking</h1>
+            <p class="category-badge government">Government</p>
+            
+            <h2>Official Resources to Check</h2>
+            
+            <div class="tool-section">
+                <h3>Resource 1: MeitY (Ministry of Electronics &amp; IT)</h3>
+                <p><strong>URL:</strong> <a href="https://meity.gov.in" target="_blank">https://meity.gov.in</a></p>
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Visit the MeitY official website</li>
+                    <li>Search for "Blocking Directives" in the search bar</li>
+                    <li>Look for press releases or notifications</li>
+                    <li>Check for orders under Section 69A of IT Act</li>
+                    <li>Download and review blocking order PDFs if available</li>
+                </ol>
+                <p class="note"><strong>Note:</strong> Blocking orders may not list specific domains publicly for security reasons</p>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Resource 2: OGAI (Online Gaming Association of India)</h3>
+                <p><strong>URL:</strong> <a href="https://ogai.gov.in" target="_blank">https://ogai.gov.in</a></p>
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Navigate to OGAI website</li>
+                    <li>Search for "Blacklist of Online Money Games"</li>
+                    <li>Check if Yono Arcade appears on prohibited list</li>
+                    <li>Review compliance guidelines</li>
+                    <li>Note any enforcement updates</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Resource 3: PIB (Press Information Bureau)</h3>
+                <p><strong>URL:</strong> <a href="https://pib.gov.in" target="_blank">https://pib.gov.in</a></p>
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Go to PIB official website</li>
+                    <li>Use search function with keywords: "online gaming blocked"</li>
+                    <li>Filter results by date (recent first)</li>
+                    <li>Read official press releases</li>
+                    <li>Check for ministerial statements</li>
+                </ol>
+            </div>
+            
+            <h2>What to Look For</h2>
+            <ul class="checklist">
+                <li>Official blocking notifications mentioning the domain</li>
+                <li>Press releases about online gaming enforcement</li>
+                <li>Legal frameworks (IT Act Section 69A)</li>
+                <li>Statistics on blocked gaming websites</li>
+                <li>Compliance requirements for legal gaming platforms</li>
+            </ul>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(5)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(7)">Next: News Monitoring →</button>
+            </div>
+        </div>
+
+        <div id="method-7" class="view method-view">
+            <h1>Method 7: News Monitoring Setup</h1>
+            <p class="category-badge news">News Monitoring</p>
+            
+            <h2>Google News Alerts Setup</h2>
+            <div class="alert-section">
+                <h3>Alert 1: Direct Platform Monitoring</h3>
+                <div class="command-block">
+                    <code>"Yono Arcade" OR "uonoarcade"</code>
+                </div>
+                <ol>
+                    <li>Go to <a href="https://www.google.com/alerts" target="_blank">google.com/alerts</a></li>
+                    <li>Enter the search query above</li>
+                    <li>Set frequency to "As-it-happens"</li>
+                    <li>Set sources to "News"</li>
+                    <li>Click "Create Alert"</li>
+                </ol>
+            </div>
+            
+            <div class="alert-section">
+                <h3>Alert 2: General Gaming Enforcement</h3>
+                <div class="command-block">
+                    <code>"online gaming" "blocked" "2025"</code>
+                </div>
+                <ol>
+                    <li>Create second alert with above query</li>
+                    <li>Set frequency to "At most once a day"</li>
+                    <li>Set region to "India"</li>
+                    <li>Language: English</li>
+                    <li>Create alert</li>
+                </ol>
+            </div>
+            
+            <div class="alert-section">
+                <h3>Alert 3: Regulatory Updates</h3>
+                <div class="command-block">
+                    <code>"OGAI" "blacklist" "gaming"</code>
+                </div>
+                <ol>
+                    <li>Set up third alert for regulatory news</li>
+                    <li>Frequency: Once a week</li>
+                    <li>Monitor government announcements</li>
+                </ol>
+            </div>
+            
+            <h2>News Source Monitoring</h2>
+            <div class="tool-section">
+                <h3>Economic Times - Gaming Section</h3>
+                <p>Visit: <a href="https://economictimes.indiatimes.com" target="_blank">economictimes.indiatimes.com</a></p>
+                <p>Search for "online gaming" weekly</p>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Business Standard</h3>
+                <p>Monitor their technology and legal sections</p>
+                <p>Set up RSS feed if available</p>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Reddit Monitoring</h3>
+                <p>Subreddit: <a href="https://www.reddit.com/r/LegalAdviceIndia" target="_blank">r/LegalAdviceIndia</a></p>
+                <p>Search for: "Yono Arcade", "online gaming", "blocked platforms"</p>
+                <p>Check weekly for user discussions and experiences</p>
+            </div>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(6)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(8)">Next: Review Monitoring →</button>
+            </div>
+        </div>
+
+        <div id="method-8" class="view method-view">
+            <h1>Method 8: Review Platform Monitoring</h1>
+            <p class="category-badge reviews">User Reviews</p>
+            
+            <h2>Review Platforms to Monitor</h2>
+            
+            <div class="tool-section">
+                <h3>Platform 1: Trustpilot</h3>
+                <p><strong>URL:</strong> <a href="https://www.trustpilot.com" target="_blank">https://www.trustpilot.com</a></p>
+                <p><strong>Current Rating:</strong> <span class="rating">2.5/5</span></p>
+                
+                <h4>Steps to Monitor:</h4>
+                <ol>
+                    <li>Search "Yono Arcade" on Trustpilot</li>
+                    <li>Read recent reviews (sort by "Newest")</li>
+                    <li>Look for patterns in complaints</li>
+                    <li>Check company response (if any)</li>
+                    <li>Note review dates vs. blocking dates</li>
+                </ol>
+                
+                <h4>Common Issues Reported:</h4>
+                <ul class="issues-list">
+                    <li><span class="issue-badge">Critical</span> Withdrawal problems</li>
+                    <li><span class="issue-badge">Critical</span> Non-payment of winnings</li>
+                    <li><span class="issue-badge">High</span> Account locked without reason</li>
+                    <li><span class="issue-badge">Medium</span> Poor customer support</li>
+                </ul>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Platform 2: Google Reviews</h3>
+                <p>Search query: <code>"Yono Arcade" reviews</code></p>
+                
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Search on Google: "Yono Arcade reviews"</li>
+                    <li>Check Google My Business if listed</li>
+                    <li>Read both positive and negative reviews</li>
+                    <li>Look for verified reviewers</li>
+                    <li>Check review timestamps</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Platform 3: App Store Monitoring</h3>
+                <p><strong>Status:</strong> Likely removed from official stores</p>
+                
+                <h4>Check:</h4>
+                <ol>
+                    <li>Search "Yono Arcade" in Google Play Store</li>
+                    <li>Search in Apple App Store</li>
+                    <li>If found, check:
+                        <ul>
+                            <li>Last update date</li>
+                            <li>Version history</li>
+                            <li>User ratings and reviews</li>
+                            <li>Developer information</li>
+                        </ul>
+                    </li>
+                    <li>Note: Removal from app stores is strong indicator of enforcement</li>
+                </ol>
+            </div>
+            
+            <h2>Example Complaint Analysis</h2>
+            <div class="example-output">
+                <h4>Sample Review Pattern (Trustpilot):</h4>
+                <pre>Timeline Analysis:
+
+October 2024: "Cannot withdraw funds for 3 weeks"
+October 2024: "Support not responding, money stuck"
+November 2024: "Website showing errors, cannot access account"
+November 2024: "Is this site still operational?"
+
+Pattern: Increasing withdrawal issues → Technical problems → Potential shutdown</pre>
+            </div>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(7)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+                <button class="btn btn--primary" onclick="showMethod(9)">Next: Legal Tracking →</button>
+            </div>
+        </div>
+
+        <div id="method-9" class="view method-view">
+            <h1>Method 9: Legal Case Tracking</h1>
+            <p class="category-badge legal">Legal</p>
+            
+            <div class="critical-date-banner">
+                <strong>🔔 CRITICAL DATE:</strong> November 4, 2025 - Supreme Court Hearing
+            </div>
+            
+            <h2>Legal Resources to Track</h2>
+            
+            <div class="tool-section">
+                <h3>Resource 1: Supreme Court of India</h3>
+                <p><strong>URL:</strong> <a href="https://supremecourtofindia.gov.in" target="_blank">https://supremecourtofindia.gov.in</a></p>
+                
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Visit the Supreme Court website</li>
+                    <li>Go to "Case Status" section</li>
+                    <li>Search for cases related to:
+                        <ul>
+                            <li>Online gaming</li>
+                            <li>IT Act Section 69A</li>
+                            <li>Gambling/betting platforms</li>
+                        </ul>
+                    </li>
+                    <li>Check daily cause list for scheduled hearings</li>
+                    <li>Download judgments when available</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Resource 2: LiveLaw</h3>
+                <p><strong>URL:</strong> <a href="https://livelaw.in" target="_blank">https://livelaw.in</a></p>
+                
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Navigate to LiveLaw portal</li>
+                    <li>Use search function: "online gaming" OR "betting"</li>
+                    <li>Filter by Supreme Court and High Courts</li>
+                    <li>Read case summaries and updates</li>
+                    <li>Check for PIL (Public Interest Litigation)</li>
+                    <li>Monitor verdict dates</li>
+                </ol>
+            </div>
+            
+            <div class="tool-section">
+                <h3>Resource 3: IndianKanoon</h3>
+                <p><strong>URL:</strong> <a href="https://indiankanoon.org" target="_blank">https://indiankanoon.org</a></p>
+                
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Open IndianKanoon database</li>
+                    <li>Search keywords:
+                        <div class="command-block">
+                            <code>"online gaming" "illegal" "blocked"</code>
+                        </div>
+                    </li>
+                    <li>Filter results by year (2024-2025)</li>
+                    <li>Read relevant judgments</li>
+                    <li>Look for precedent-setting cases</li>
+                    <li>Note citations for reference</li>
+                </ol>
+            </div>
+            
+            <h2>Key Legal Frameworks</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Law/Act</th>
+                        <th>Relevant Section</th>
+                        <th>Application</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>IT Act 2000</td>
+                        <td>Section 69A</td>
+                        <td>Power to block websites</td>
+                    </tr>
+                    <tr>
+                        <td>Public Gambling Act 1867</td>
+                        <td>Various</td>
+                        <td>Prohibition of gambling houses</td>
+                    </tr>
+                    <tr>
+                        <td>Online Gaming Rules 2023</td>
+                        <td>All sections</td>
+                        <td>Regulation of online gaming</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h2>Tracking Checklist</h2>
+            <ul class="checklist">
+                <li>Check case status weekly on Supreme Court website</li>
+                <li>Monitor LiveLaw for breaking legal news</li>
+                <li>Review new judgments on IndianKanoon monthly</li>
+                <li>Note hearing dates and set reminders</li>
+                <li>Track enforcement timeline and compliance deadlines</li>
+                <li>Watch for appeals or stay orders</li>
+            </ul>
+            
+            <div class="navigation-buttons">
+                <button class="btn btn--secondary" onclick="showMethod(8)">← Previous</button>
+                <button class="btn btn--secondary" onclick="showView('home')">Home</button>
+            </div>
+        </div>
+
+        <!-- Workflow View -->
+        <div id="workflow" class="view">
+            <h1>Tracking Workflow</h1>
+            <p>Follow this systematic approach to stay updated on platform status and enforcement actions.</p>
+            
+            <div class="workflow-section">
+                <h2>📅 Daily Tasks (5 minutes)</h2>
+                <ol class="workflow-list">
+                    <li>
+                        <strong>Check MeitY Homepage</strong>
+                        <p>Look for new blocking orders or press releases</p>
+                    </li>
+                    <li>
+                        <strong>Google News Search</strong>
+                        <p>Search "Yono Arcade" for latest news</p>
+                    </li>
+                    <li>
+                        <strong>Trustpilot Review Check</strong>
+                        <p>Check for new user complaints or updates</p>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="workflow-section">
+                <h2>📊 Weekly Tasks (15 minutes)</h2>
+                <ol class="workflow-list">
+                    <li>
+                        <strong>Economic Times Gaming Section</strong>
+                        <p>Review articles about online gaming enforcement</p>
+                    </li>
+                    <li>
+                        <strong>Run DNS Lookup</strong>
+                        <p>Execute: <code>nslookup uonoarcade.com</code></p>
+                        <p>Check if domain still resolves</p>
+                    </li>
+                    <li>
+                        <strong>Reddit Discussion Check</strong>
+                        <p>Browse r/LegalAdviceIndia for user experiences</p>
+                    </li>
+                    <li>
+                        <strong>LiveLaw Case Updates</strong>
+                        <p>Check for new legal developments or hearings</p>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="workflow-section">
+                <h2>📈 Monthly Tasks (30 minutes)</h2>
+                <ol class="workflow-list">
+                    <li>
+                        <strong>Blacklist Checker Scan</strong>
+                        <p>Use Sitechecker or IsItBan to check blacklist status</p>
+                    </li>
+                    <li>
+                        <strong>VirusTotal Comprehensive Scan</strong>
+                        <p>Full URL and domain analysis</p>
+                    </li>
+                    <li>
+                        <strong>OGAI Website Review</strong>
+                        <p>Check official gaming association updates</p>
+                    </li>
+                    <li>
+                        <strong>WHOIS Changes Monitoring</strong>
+                        <p>Track any registration or nameserver changes</p>
+                    </li>
+                    <li>
+                        <strong>Legal Database Search</strong>
+                        <p>Search IndianKanoon for new judgments</p>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="workflow-section">
+                <h2>🎯 Critical Milestone Checklist</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Milestone</th>
+                            <th>What to Check</th>
+                            <th>Priority</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>November 4, 2025 Hearing</td>
+                            <td>Supreme Court verdict and orders</td>
+                            <td><span class="status status--error">Critical</span></td>
+                        </tr>
+                        <tr>
+                            <td>Domain Expiry Date</td>
+                            <td>December 1, 2025 - Check renewal status</td>
+                            <td><span class="status status--warning">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>Government Press Releases</td>
+                            <td>MeitY and PIB announcements</td>
+                            <td><span class="status status--warning">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>App Store Removal</td>
+                            <td>Check Google Play and Apple App Store</td>
+                            <td><span class="status status--info">Medium</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Quick Check View -->
+        <div id="quick-check" class="view">
+            <h1>Quick Platform Status Check</h1>
+            <p>Answer these questions to quickly determine if Yono Arcade is actively operating, in decline, or shut down.</p>
+            
+            <div class="quick-check-form">
+                <div class="check-item">
+                    <h3>1. Does DNS lookup return an IP address?</h3>
+                    <label>
+                        <input type="radio" name="q1" value="yes"> Yes - Domain resolves
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="no"> No - NXDOMAIN or error
+                    </label>
+                </div>
+                
+                <div class="check-item">
+                    <h3>2. Can you access the website (without actually visiting)?</h3>
+                    <label>
+                        <input type="radio" name="q2" value="yes"> Yes - Site loads
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="no"> No - Timeout or blocked
+                    </label>
+                </div>
+                
+                <div class="check-item">
+                    <h3>3. Are there recent user reviews (within 7 days)?</h3>
+                    <label>
+                        <input type="radio" name="q3" value="yes"> Yes - Recent activity
+                    </label>
+                    <label>
+                        <input type="radio" name="q3" value="no"> No - No recent reviews
+                    </label>
+                </div>
+                
+                <div class="check-item">
+                    <h3>4. Is the domain expiry date in the future?</h3>
+                    <label>
+                        <input type="radio" name="q4" value="yes"> Yes - Domain active
+                    </label>
+                    <label>
+                        <input type="radio" name="q4" value="no"> No - Domain expired
+                    </label>
+                </div>
+                
+                <div class="check-item">
+                    <h3>5. Are there news articles about blocking/shutdown?</h3>
+                    <label>
+                        <input type="radio" name="q5" value="yes"> Yes - Enforcement reported
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="no"> No - No blocking news
+                    </label>
+                </div>
+                
+                <div class="check-item">
+                    <h3>6. Is it listed on government blacklists?</h3>
+                    <label>
+                        <input type="radio" name="q6" value="yes"> Yes - Officially blacklisted
+                    </label>
+                    <label>
+                        <input type="radio" name="q6" value="no"> No - Not found on lists
+                    </label>
+                </div>
+                
+                <button class="btn btn--primary" onclick="analyzeQuickCheck()">Analyze Results</button>
+            </div>
+            
+            <div id="quick-check-result" class="result-section" style="display: none;">
+                <h2>Analysis Result</h2>
+                <div id="result-content"></div>
+            </div>
+        </div>
+
+        <!-- Warnings & Resources View -->
+        <div id="warnings" class="view">
+            <h1>Warnings &amp; Resources</h1>
+            
+            <div class="warning-section critical">
+                <h2>⚠️ Legal Warnings - DO NOT:</h2>
+                <ul class="warning-list">
+                    <li>❌ <strong>Do NOT access the platform yourself</strong>
+                        <p>Accessing illegal gaming platforms may violate Indian law</p>
+                    </li>
+                    <li>❌ <strong>Do NOT create promotional content</strong>
+                        <p>Promoting illegal platforms can result in legal liability</p>
+                    </li>
+                    <li>❌ <strong>Do NOT assist others in accessing</strong>
+                        <p>Helping others bypass blocks is potentially illegal</p>
+                    </li>
+                    <li>❌ <strong>Do NOT use VPN to bypass blocks</strong>
+                        <p>Circumventing government blocks violates IT Act</p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="warning-section technical">
+                <h2>🔧 Important Technical Notes:</h2>
+                <ul class="info-list">
+                    <li>📌 <strong>WHOIS data may be hidden</strong>
+                        <p>Many domains use privacy protection services to hide owner information</p>
+                    </li>
+                    <li>📌 <strong>DNS blocking varies by ISP</strong>
+                        <p>Different internet providers implement blocks at different times</p>
+                    </li>
+                    <li>📌 <strong>Government lists not real-time</strong>
+                        <p>Official databases may take weeks to update after enforcement actions</p>
+                    </li>
+                    <li>📌 <strong>Information propagation takes time</strong>
+                        <p>DNS changes and blocking can take 24-72 hours to propagate globally</p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="warning-section ethical">
+                <h2>✅ Ethical Guidelines:</h2>
+                <ul class="success-list">
+                    <li>✓ <strong>Use only for awareness and research</strong>
+                        <p>This guide is for educational and monitoring purposes only</p>
+                    </li>
+                    <li>✓ <strong>Never participate in platform activities</strong>
+                        <p>Do not create accounts or engage with illegal platforms</p>
+                    </li>
+                    <li>✓ <strong>Never promote access methods</strong>
+                        <p>Do not share workarounds or bypass techniques</p>
+                    </li>
+                    <li>✓ <strong>Report to authorities if needed</strong>
+                        <p>Use <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a> to report suspicious activities</p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="resources-section">
+                <h2>📚 Additional Resources:</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Resource</th>
+                            <th>Purpose</th>
+                            <th>Link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>National Cyber Crime Portal</td>
+                            <td>Report illegal gaming platforms</td>
+                            <td><a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></td>
+                        </tr>
+                        <tr>
+                            <td>MeitY</td>
+                            <td>Official IT ministry updates</td>
+                            <td><a href="https://meity.gov.in" target="_blank">meity.gov.in</a></td>
+                        </tr>
+                        <tr>
+                            <td>IT Act 2000</td>
+                            <td>Read the law (Section 69A)</td>
+                            <td><a href="https://indiankanoon.org" target="_blank">indiankanoon.org</a></td>
+                        </tr>
+                        <tr>
+                            <td>OGAI</td>
+                            <td>Gaming industry regulations</td>
+                            <td><a href="https://ogai.gov.in" target="_blank">ogai.gov.in</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="disclaimer">
+                <h3>Disclaimer</h3>
+                <p>This tracking guide is provided for informational and educational purposes only. It is intended to help individuals monitor government enforcement actions and understand the legal landscape surrounding online gaming platforms in India. The information should not be construed as legal advice. Always consult with a qualified legal professional for specific legal guidance. The creators of this guide do not endorse or promote access to illegal gaming platforms.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
